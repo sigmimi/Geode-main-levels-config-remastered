@@ -1,0 +1,19 @@
+{
+	"geode": "6.1.0",
+	"early-load": true,
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"version": "v1.0.0",
+	"id": "sigmimi.main-levels-config-remastered",
+	"name": "Main Levels Config Remastered",
+	"developers": [ "sigmimi", "lil2kki" ],
+	"description": "Edit main levels at runtime based on config! Remastered for GD 2.2091 and Geode 6.1.0. Based on Main Levels Config by lil2kki.",
+	"links": {
+		"source": "https://github.com/lil2kki/Main-Levels-Config"
+	},
+	"tags": [ "gameplay", "music", "interface", "utility", "customization", "cheat" ]
+}
